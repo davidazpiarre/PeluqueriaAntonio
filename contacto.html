@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Horario, dirección, teléfono y formulario de contacto de Peluquería Antonio Comín en Zaragoza. También en Instagram, Facebook y WhatsApp." />
+  <title>Horario &amp; Contacto | Peluquería Antonio Comín — Zaragoza</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="header" class="scrolled">
+    <div class="container">
+      <div class="header-inner">
+
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="fa-solid fa-scissors"></i></div>
+          <div class="logo-text">
+            <span class="name">Antonio Comín</span>
+            <span class="tagline">Peluquería &amp; Estilismo</span>
+          </div>
+        </a>
+
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="galeria.html">Nuestro Trabajo</a></li>
+            <li><a href="contacto.html">Horario &amp; Contacto</a></li>
+            <li>
+              <a href="https://booksy.com/es-es/tu-salon-placeholder" target="_blank" rel="noopener" class="btn btn-gold nav-cta">
+                <i class="fa-regular fa-calendar-check"></i> Reservar Cita
+              </a>
+            </li>
+          </ul>
+          <button class="hamburger" aria-label="Abrir menú">
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú móvil -->
+  <nav class="mobile-nav">
+    <a href="index.html">Inicio</a>
+    <a href="galeria.html">Nuestro Trabajo</a>
+    <a href="contacto.html">Horario &amp; Contacto</a>
+    <div class="mobile-cta">
+      <a href="https://booksy.com/es-es/tu-salon-placeholder" target="_blank" rel="noopener" class="btn btn-gold">
+        <i class="fa-regular fa-calendar-check"></i> Reservar Cita
+      </a>
+    </div>
+  </nav>
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600&q=80');"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <span class="section-label">Encuéntranos</span>
+      <h1 class="section-title light">Horario &amp; Contacto</h1>
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="index.html">Inicio</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span>Contacto</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ===================== CONTACTO ===================== -->
+  <section id="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Columna izquierda: Horario + Datos -->
+        <div>
+
+          <!-- Horario -->
+          <div class="reveal">
+            <span class="section-label">Cuándo estamos</span>
+            <h2 class="section-title">Horario de Apertura</h2>
+            <div class="divider"><span></span><i class="fa-regular fa-clock"></i><span></span></div>
+
+            <table class="schedule-table" aria-label="Horario de apertura">
+              <tbody>
+                <tr data-day="1">
+                  <td>Lunes</td>
+                  <td>09:30 – 13:30 &nbsp;/&nbsp; 16:00 – 20:00</td>
+                </tr>
+                <tr data-day="2">
+                  <td>Martes</td>
+                  <td>09:30 – 13:30 &nbsp;/&nbsp; 16:00 – 20:00</td>
+                </tr>
+                <tr data-day="3">
+                  <td>Miércoles</td>
+                  <td>09:30 – 13:30 &nbsp;/&nbsp; 16:00 – 20:00</td>
+                </tr>
+                <tr data-day="4">
+                  <td>Jueves</td>
+                  <td>09:30 – 20:00 &nbsp;(jornada continua)</td>
+                </tr>
+                <tr data-day="5">
+                  <td>Viernes</td>
+                  <td>09:30 – 20:00 &nbsp;(jornada continua)</td>
+                </tr>
+                <tr data-day="6">
+                  <td>Sábado</td>
+                  <td>09:00 – 14:00</td>
+                </tr>
+                <tr class="closed" data-day="0">
+                  <td>Domingo</td>
+                  <td>Cerrado</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <p style="margin-top: 18px; font-size: 0.85rem; color: var(--gray);">
+              <i class="fa-solid fa-circle-info" style="color: var(--gold); margin-right: 6px;"></i>
+              Para citas fuera de horario o eventos especiales, contáctanos directamente.
+            </p>
+          </div>
+
+          <!-- Datos de contacto -->
+          <div style="margin-top: 48px;" class="reveal">
+            <span class="section-label">Cómo contactarnos</span>
+            <h2 class="section-title">Información de Contacto</h2>
+            <div class="divider"><span></span><i class="fa-solid fa-location-dot"></i><span></span></div>
+
+            <div class="contact-items">
+
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="contact-item-text">
+                  <p class="label">Dirección</p>
+                  <p>
+                    Calle de Alfonso I, 14<br>
+                    50001 Zaragoza, Aragón, España<br>
+                    <a href="https://maps.google.com/?q=Calle+Alfonso+I+14+Zaragoza" target="_blank" rel="noopener" style="color: var(--gold); font-size: 0.85rem; margin-top: 6px; display: inline-block;">
+                      <i class="fa-solid fa-map-pin"></i> Ver en Google Maps
+                    </a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="contact-item-text">
+                  <p class="label">Teléfono</p>
+                  <p>
+                    <a href="tel:+34976000000">976 00 00 00</a><br>
+                    <small style="color: var(--gray-light); font-size: 0.82rem;">Llamadas y WhatsApp</small>
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="fa-regular fa-envelope"></i></div>
+                <div class="contact-item-text">
+                  <p class="label">Email</p>
+                  <p><a href="mailto:info@antoniocomin.es">info@antoniocomin.es</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon"><i class="fa-regular fa-calendar-check"></i></div>
+                <div class="contact-item-text">
+                  <p class="label">Reservas Online</p>
+                  <p>
+                    <a href="https://booksy.com/es-es/tu-salon-placeholder" target="_blank" rel="noopener">
+                      Reservar cita en Booksy
+                    </a>
+                  </p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Redes sociales -->
+            <div style="margin-top: 8px;">
+              <p style="font-size: 0.8rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px;">
+                Síguenos en redes sociales
+              </p>
+              <div class="contact-socials">
+                <a href="#" class="contact-social-btn instagram" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+                <a href="#" class="contact-social-btn facebook" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook-f"></i> Facebook
+                </a>
+                <a href="https://wa.me/34600000000" target="_blank" rel="noopener" class="contact-social-btn whatsapp" aria-label="WhatsApp">
+                  <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Columna derecha: Formulario -->
+        <div class="contact-form-wrap reveal-right">
+          <span class="section-label">Escríbenos</span>
+          <h2 class="section-title">Envíanos un Mensaje</h2>
+          <div class="divider"><span></span><i class="fa-regular fa-paper-plane"></i><span></span></div>
+          <p class="section-subtitle">
+            ¿Tienes alguna pregunta sobre nuestros servicios o quieres concertar una cita?
+            Escríbenos y te responderemos en menos de 24 horas.
+          </p>
+
+          <form id="contact-form" class="contact-form" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre *</label>
+                <input
+                  type="text"
+                  id="nombre"
+                  name="nombre"
+                  placeholder="Tu nombre"
+                  required
+                  autocomplete="given-name"
+                />
+                <span class="error-msg">Por favor, introduce tu nombre</span>
+              </div>
+              <div class="form-group">
+                <label for="apellidos">Apellidos</label>
+                <input
+                  type="text"
+                  id="apellidos"
+                  name="apellidos"
+                  placeholder="Tus apellidos"
+                  autocomplete="family-name"
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="tu@email.com"
+                  required
+                  autocomplete="email"
+                />
+                <span class="error-msg">Introduce un email válido</span>
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input
+                  type="tel"
+                  id="telefono"
+                  name="telefono"
+                  placeholder="600 000 000"
+                  autocomplete="tel"
+                />
+                <span class="error-msg">Número de teléfono no válido</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="servicio">Servicio de interés</label>
+              <select id="servicio" name="servicio">
+                <option value="">-- Seleccionar servicio --</option>
+                <option value="corte">Corte &amp; Peinado</option>
+                <option value="color">Color &amp; Mechas</option>
+                <option value="tratamiento">Tratamientos Capilares</option>
+                <option value="novia">Peinado de Novia</option>
+                <option value="barberia">Barbería Clásica</option>
+                <option value="extensiones">Extensiones</option>
+                <option value="otro">Otro / Consulta general</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje *</label>
+              <textarea
+                id="mensaje"
+                name="mensaje"
+                placeholder="Cuéntanos en qué podemos ayudarte..."
+                required
+              ></textarea>
+              <span class="error-msg">Por favor, escribe tu mensaje</span>
+            </div>
+
+            <div class="form-group" style="flex-direction: row; align-items: flex-start; gap: 10px;">
+              <input type="checkbox" id="privacidad" name="privacidad" required style="margin-top: 4px; width: auto; accent-color: var(--gold);" />
+              <label for="privacidad" style="font-size: 0.82rem; font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--gray);">
+                He leído y acepto la <a href="#" style="color: var(--gold);">Política de Privacidad</a> *
+              </label>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn btn-gold">
+                <i class="fa-regular fa-paper-plane"></i> Enviar Mensaje
+              </button>
+            </div>
+
+          </form>
+
+          <!-- Mensaje de éxito -->
+          <div id="form-success" class="form-success">
+            <i class="fa-solid fa-circle-check"></i>
+            <h3>¡Mensaje Enviado!</h3>
+            <p>Gracias por contactarnos. Te responderemos en menos de 24 horas.</p>
+            <p style="margin-top: 12px; font-size: 0.88rem; color: var(--gray);">
+              O reserva directamente en
+              <a href="https://booksy.com/es-es/tu-salon-placeholder" target="_blank" rel="noopener" style="color: var(--gold);">Booksy</a>.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MAPA ===================== -->
+  <div id="map-section">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2958.127!2d-0.882!3d41.656!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd5914df0af5b3b5%3A0x54e42ee04eeae44b!2sC.%20de%20Alfonso%20I%2C%2050001%20Zaragoza!5e0!3m2!1ses!2ses!4v1700000000000"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="Ubicación de Peluquería Antonio Comín en Zaragoza"
+      allowfullscreen
+    ></iframe>
+  </div>
+
+  <!-- ===================== CTA ===================== -->
+  <section id="cta-booking">
+    <div class="container">
+      <span class="section-label" style="justify-content: center; display: flex;">Reservas</span>
+      <h2 class="section-title reveal">Reserva tu cita ahora</h2>
+      <p class="section-subtitle light reveal" style="margin: 0 auto 0;">
+        Elige el servicio, el profesional y el horario que más te convenga.
+        Rápido, sencillo y sin esperas.
+      </p>
+      <div class="cta-btns" style="margin-top: 40px;">
+        <a href="https://booksy.com/es-es/tu-salon-placeholder" target="_blank" rel="noopener" class="btn btn-dark reveal">
+          <i class="fa-regular fa-calendar-check"></i> Reservar en Booksy
+        </a>
+        <a href="tel:+34976000000" class="btn btn-outline-white reveal">
+          <i class="fa-solid fa-phone"></i> 976 00 00 00
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fa-solid fa-scissors"></i></div>
+            <div class="logo-text">
+              <span class="name">Antonio Comín</span>
+              <span class="tagline">Peluquería &amp; Estilismo</span>
+            </div>
+          </a>
+          <p>Salón unisex de referencia en Zaragoza desde 2004. Calidad, dedicación y pasión por la belleza en cada visita.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://wa.me/34600000000" class="social-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://booksy.com/es-es/tu-salon-placeholder" target="_blank" rel="noopener" class="social-btn" aria-label="Booksy">
+              <i class="fa-regular fa-calendar-check"></i>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-col">
+          <h4>Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#about">Sobre Nosotros</a></li>
+            <li><a href="index.html#services">Servicios</a></li>
+            <li><a href="galeria.html">Nuestro Trabajo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#services">Corte &amp; Peinado</a></li>
+            <li><a href="index.html#services">Color &amp; Mechas</a></li>
+            <li><a href="index.html#services">Tratamientos</a></li>
+            <li><a href="index.html#services">Peinados Novia</a></li>
+            <li><a href="index.html#services">Barbería Clásica</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul class="footer-contact">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Calle de Alfonso I, 14<br>50001 Zaragoza, España</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+34976000000">976 00 00 00</a>
+            </li>
+            <li>
+              <i class="fa-regular fa-envelope"></i>
+              <a href="mailto:info@antoniocomin.es">info@antoniocomin.es</a>
+            </li>
+            <li>
+              <i class="fa-regular fa-clock"></i>
+              <span>Lun–Sáb: 9:30–20:00<br>Dom: Cerrado</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025 Peluquería Antonio Comín · Zaragoza ·
+          <a href="#">Aviso Legal</a> ·
+          <a href="#">Política de Privacidad</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
