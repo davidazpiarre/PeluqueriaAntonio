@@ -247,6 +247,13 @@ button, input, textarea, select { font-family: inherit; }
   color: var(--gold);
 }
 
+.logo-img {
+  height: 54px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
 .nav-links {
   display: flex;
   align-items: center;
@@ -351,6 +358,142 @@ button, input, textarea, select { font-family: inherit; }
 .mobile-nav .btn { width: calc(100% - 56px); margin: 0 28px; justify-content: center; }
 
 /* ================================================================
+   HERO LAYOUT DOS COLUMNAS
+   ================================================================ */
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1fr 390px;
+  gap: 48px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.hero-layout .hero-content {
+  max-width: none;
+}
+
+.hero-card {
+  background: rgba(17,17,17,0.82);
+  border: 1px solid rgba(201,168,76,0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 26px 28px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-card-title {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-card-divider {
+  border: none;
+  border-top: 1px solid rgba(201,168,76,0.2);
+  margin: 16px 0;
+}
+
+.hero-schedule {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.78rem;
+}
+
+.hero-schedule tr { border-bottom: 1px solid rgba(255,255,255,0.06); }
+.hero-schedule tr:last-child { border-bottom: none; }
+
+.hero-schedule td {
+  padding: 6px 0;
+  color: rgba(255,255,255,0.78);
+  line-height: 1.4;
+}
+
+.hero-schedule td:first-child {
+  font-weight: 700;
+  color: var(--white);
+  width: 36%;
+}
+
+.hero-schedule tr.today td { color: var(--gold); }
+
+.hero-schedule tr.closed td:last-child {
+  color: #e05555;
+  font-weight: 600;
+}
+
+.hero-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.hero-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.75);
+}
+
+.hero-contact-item i {
+  color: var(--gold);
+  width: 13px;
+  flex-shrink: 0;
+  margin-top: 3px;
+  font-size: 0.78rem;
+}
+
+.hero-contact-item a {
+  color: rgba(255,255,255,0.75);
+  transition: color 0.3s;
+}
+
+.hero-contact-item a:hover { color: var(--gold); }
+
+.hero-card-socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero-card-socials span {
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.hero-social-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.7);
+  font-size: 0.8rem;
+  transition: var(--trans);
+}
+
+.hero-social-icon:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+/* ================================================================
    HERO
    ================================================================ */
 #hero {
@@ -360,6 +503,7 @@ button, input, textarea, select { font-family: inherit; }
   display: flex;
   align-items: center;
   overflow: hidden;
+  padding-top: var(--header-h);
 }
 
 .hero-bg {
@@ -1320,15 +1464,266 @@ button, input, textarea, select { font-family: inherit; }
 }
 
 /* ================================================================
+   TARIFAS (dentro de servicios)
+   ================================================================ */
+.pricing-section {
+  margin-top: 72px;
+  padding-top: 64px;
+  border-top: 1px solid var(--border);
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.pricing-header .divider { justify-content: center; }
+
+.pricing-tabs { max-width: 960px; margin: 0 auto; }
+
+.pricing-tab-nav {
+  display: flex;
+  border-bottom: 2px solid var(--border);
+  margin-bottom: 40px;
+}
+
+.pricing-tab-btn {
+  padding: 12px 36px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: none;
+  background: none;
+  color: var(--gray);
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pricing-tab-btn::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform 0.3s;
+}
+
+.pricing-tab-btn.active { color: var(--gold); }
+.pricing-tab-btn.active::after { transform: scaleX(1); }
+.pricing-tab-btn:hover { color: var(--gold-dark); }
+
+.pricing-panel { display: none; }
+.pricing-panel.active { display: block; }
+
+.pricing-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.pricing-columns-single { grid-template-columns: 1fr; max-width: 480px; }
+
+.pricing-group-title {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pricing-group-title i { color: var(--gold); font-size: 0.85rem; }
+
+.price-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.price-item:last-child { border-bottom: none; }
+
+.price-item-featured {
+  background: rgba(201,168,76,0.07);
+  padding: 9px 10px;
+  margin: 0 -10px 4px;
+  border-bottom: none !important;
+}
+
+.price-name {
+  display: block;
+  font-size: 0.87rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 2px;
+}
+
+.price-desc {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--gray-light);
+  line-height: 1.4;
+}
+
+.price-val {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--gold);
+  white-space: nowrap;
+  flex-shrink: 0;
+  padding-top: 1px;
+}
+
+.pricing-note {
+  margin-top: 32px;
+  font-size: 0.82rem;
+  color: var(--gray);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pricing-note i { color: var(--gold); }
+
+/* ================================================================
+   EQUIPO
+   ================================================================ */
+#team {
+  padding: 110px 0;
+  background: var(--off-white);
+}
+
+.team-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.team-header .divider { justify-content: center; }
+
+.team-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.team-grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.team-card {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  background: var(--white);
+  padding: 32px;
+  border-bottom: 3px solid var(--gold);
+  transition: var(--trans);
+}
+
+.team-card:hover {
+  box-shadow: var(--shadow-dark);
+  transform: translateY(-4px);
+}
+
+.team-img-wrap { width: 140px; flex-shrink: 0; }
+
+.team-img-wrap img {
+  width: 140px;
+  height: 180px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+.team-name {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 4px;
+}
+
+.team-role {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+.team-bio {
+  font-size: 0.9rem;
+  color: var(--gray);
+  line-height: 1.8;
+}
+
+/* ================================================================
+   CTA COMPACTO
+   ================================================================ */
+#cta-compact {
+  padding: 48px 0;
+  background: var(--dark);
+}
+
+.cta-compact-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.cta-compact-text h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.3rem, 2.5vw, 1.75rem);
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+
+.cta-compact-text p {
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.55);
+}
+
+.cta-compact-btns {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+/* ================================================================
    RESPONSIVE
    ================================================================ */
 @media (max-width: 1100px) {
+  .hero-layout   { grid-template-columns: 1fr 340px; gap: 32px; }
   .services-grid { grid-template-columns: repeat(2, 1fr); }
   .gallery-grid  { grid-template-columns: repeat(3, 1fr); }
   .footer-grid   { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .pricing-columns { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 900px) {
+  .hero-layout         { grid-template-columns: 1fr; }
+  .hero-card           { display: none; }
   .about-grid          { grid-template-columns: 1fr; gap: 48px; }
   .about-image-accent  { display: none; }
   .about-badge         { left: 16px; }
@@ -1336,6 +1731,12 @@ button, input, textarea, select { font-family: inherit; }
   .contact-grid        { grid-template-columns: 1fr; gap: 48px; }
   .lightbox-prev       { left: -42px; }
   .lightbox-next       { right: -42px; }
+  .pricing-columns           { grid-template-columns: 1fr; }
+  .team-grid, .team-grid-3  { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 640px) {
+  .team-grid, .team-grid-3  { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 768px) {
@@ -1354,7 +1755,7 @@ button, input, textarea, select { font-family: inherit; }
 
   .form-row      { grid-template-columns: 1fr; }
 
-  #about, #services, #testimonials, #cta-booking, #gallery, #contact-section {
+  #about, #services, #testimonials, #gallery, #contact-section, #team {
     padding: 70px 0;
   }
 
@@ -1364,6 +1765,14 @@ button, input, textarea, select { font-family: inherit; }
   .lightbox-next { display: none; }
   .lightbox-inner { max-width: 96vw; }
   .lightbox-inner img { max-width: 96vw; }
+
+  .team-card { flex-direction: column; }
+  .team-img-wrap, .team-img-wrap img { width: 100%; height: 260px; }
+
+  .cta-compact-inner { flex-direction: column; text-align: center; }
+  .cta-compact-btns  { justify-content: center; }
+
+  .pricing-tab-btn { padding: 10px 20px; font-size: 0.78rem; }
 }
 
 @media (max-width: 480px) {

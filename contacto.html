@@ -20,11 +20,7 @@
       <div class="header-inner">
 
         <a href="index.html" class="logo">
-          <div class="logo-icon"><i class="fa-solid fa-scissors"></i></div>
-          <div class="logo-text">
-            <span class="name">Antonio Comín</span>
-            <span class="tagline">Peluquería &amp; Estilismo</span>
-          </div>
+          <img src="images/Logo.jpg" alt="Peluquería Antonio Comín" class="logo-img" />
         </a>
 
         <nav>
@@ -79,242 +75,122 @@
     <div class="container">
       <div class="contact-grid">
 
-        <!-- Columna izquierda: Horario + Datos -->
-        <div>
+        <!-- Horario -->
+        <div class="reveal">
+          <span class="section-label">Cuándo estamos</span>
+          <h2 class="section-title">Horario de Apertura</h2>
+          <div class="divider"><span></span><i class="fa-regular fa-clock"></i><span></span></div>
 
-          <!-- Horario -->
-          <div class="reveal">
-            <span class="section-label">Cuándo estamos</span>
-            <h2 class="section-title">Horario de Apertura</h2>
-            <div class="divider"><span></span><i class="fa-regular fa-clock"></i><span></span></div>
+          <table class="schedule-table" aria-label="Horario de apertura">
+            <tbody>
+              <tr data-day="1">
+                <td>Lunes</td>
+                <td>09:00 – 14:00 &nbsp;/&nbsp; 16:00 – 21:00</td>
+              </tr>
+              <tr data-day="2">
+                <td>Martes</td>
+                <td>09:00 – 14:00 &nbsp;/&nbsp; 16:00 – 21:00</td>
+              </tr>
+              <tr data-day="3">
+                <td>Miércoles</td>
+                <td>09:00 – 14:00 &nbsp;/&nbsp; 16:00 – 21:00</td>
+              </tr>
+              <tr data-day="4">
+                <td>Jueves</td>
+                <td>09:00 – 14:00 &nbsp;/&nbsp; 16:00 – 21:00</td>
+              </tr>
+              <tr data-day="5">
+                <td>Viernes</td>
+                <td>08:30 – 14:00 &nbsp;/&nbsp; 16:00 – 21:00</td>
+              </tr>
+              <tr data-day="6">
+                <td>Sábado</td>
+                <td>08:00 – 14:00</td>
+              </tr>
+              <tr class="closed" data-day="0">
+                <td>Domingo</td>
+                <td>Cerrado</td>
+              </tr>
+            </tbody>
+          </table>
 
-            <table class="schedule-table" aria-label="Horario de apertura">
-              <tbody>
-                <tr data-day="1">
-                  <td>Lunes</td>
-                  <td>09:30 – 13:30 &nbsp;/&nbsp; 16:00 – 20:00</td>
-                </tr>
-                <tr data-day="2">
-                  <td>Martes</td>
-                  <td>09:30 – 13:30 &nbsp;/&nbsp; 16:00 – 20:00</td>
-                </tr>
-                <tr data-day="3">
-                  <td>Miércoles</td>
-                  <td>09:30 – 13:30 &nbsp;/&nbsp; 16:00 – 20:00</td>
-                </tr>
-                <tr data-day="4">
-                  <td>Jueves</td>
-                  <td>09:30 – 20:00 &nbsp;(jornada continua)</td>
-                </tr>
-                <tr data-day="5">
-                  <td>Viernes</td>
-                  <td>09:30 – 20:00 &nbsp;(jornada continua)</td>
-                </tr>
-                <tr data-day="6">
-                  <td>Sábado</td>
-                  <td>09:00 – 14:00</td>
-                </tr>
-                <tr class="closed" data-day="0">
-                  <td>Domingo</td>
-                  <td>Cerrado</td>
-                </tr>
-              </tbody>
-            </table>
-
-            <p style="margin-top: 18px; font-size: 0.85rem; color: var(--gray);">
-              <i class="fa-solid fa-circle-info" style="color: var(--gold); margin-right: 6px;"></i>
-              Para citas fuera de horario o eventos especiales, contáctanos directamente.
-            </p>
-          </div>
-
-          <!-- Datos de contacto -->
-          <div style="margin-top: 48px;" class="reveal">
-            <span class="section-label">Cómo contactarnos</span>
-            <h2 class="section-title">Información de Contacto</h2>
-            <div class="divider"><span></span><i class="fa-solid fa-location-dot"></i><span></span></div>
-
-            <div class="contact-items">
-
-              <div class="contact-item">
-                <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
-                <div class="contact-item-text">
-                  <p class="label">Dirección</p>
-                  <p>
-                    Calle de Alfonso I, 14<br>
-                    50001 Zaragoza, Aragón, España<br>
-                    <a href="https://maps.google.com/?q=Calle+Alfonso+I+14+Zaragoza" target="_blank" rel="noopener" style="color: var(--gold); font-size: 0.85rem; margin-top: 6px; display: inline-block;">
-                      <i class="fa-solid fa-map-pin"></i> Ver en Google Maps
-                    </a>
-                  </p>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
-                <div class="contact-item-text">
-                  <p class="label">Teléfono</p>
-                  <p>
-                    <a href="tel:+34976000000">976 00 00 00</a><br>
-                    <small style="color: var(--gray-light); font-size: 0.82rem;">Llamadas y WhatsApp</small>
-                  </p>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-item-icon"><i class="fa-regular fa-envelope"></i></div>
-                <div class="contact-item-text">
-                  <p class="label">Email</p>
-                  <p><a href="mailto:info@antoniocomin.es">info@antoniocomin.es</a></p>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-item-icon"><i class="fa-regular fa-calendar-check"></i></div>
-                <div class="contact-item-text">
-                  <p class="label">Reservas Online</p>
-                  <p>
-                    <a href="https://booksy.com/es-es/tu-salon-placeholder" target="_blank" rel="noopener">
-                      Reservar cita en Booksy
-                    </a>
-                  </p>
-                </div>
-              </div>
-
-            </div>
-
-            <!-- Redes sociales -->
-            <div style="margin-top: 8px;">
-              <p style="font-size: 0.8rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px;">
-                Síguenos en redes sociales
-              </p>
-              <div class="contact-socials">
-                <a href="#" class="contact-social-btn instagram" aria-label="Instagram">
-                  <i class="fa-brands fa-instagram"></i> Instagram
-                </a>
-                <a href="#" class="contact-social-btn facebook" aria-label="Facebook">
-                  <i class="fa-brands fa-facebook-f"></i> Facebook
-                </a>
-                <a href="https://wa.me/34600000000" target="_blank" rel="noopener" class="contact-social-btn whatsapp" aria-label="WhatsApp">
-                  <i class="fa-brands fa-whatsapp"></i> WhatsApp
-                </a>
-              </div>
-            </div>
-
-          </div>
+          <p style="margin-top: 18px; font-size: 0.85rem; color: var(--gray);">
+            <i class="fa-solid fa-circle-info" style="color: var(--gold); margin-right: 6px;"></i>
+            Para citas fuera de horario o eventos especiales, contáctanos directamente.
+          </p>
         </div>
 
-        <!-- Columna derecha: Formulario -->
-        <div class="contact-form-wrap reveal-right">
-          <span class="section-label">Escríbenos</span>
-          <h2 class="section-title">Envíanos un Mensaje</h2>
-          <div class="divider"><span></span><i class="fa-regular fa-paper-plane"></i><span></span></div>
-          <p class="section-subtitle">
-            ¿Tienes alguna pregunta sobre nuestros servicios o quieres concertar una cita?
-            Escríbenos y te responderemos en menos de 24 horas.
-          </p>
+        <!-- Contacto -->
+        <div class="reveal-right">
+          <span class="section-label">Cómo contactarnos</span>
+          <h2 class="section-title">Información de Contacto</h2>
+          <div class="divider"><span></span><i class="fa-solid fa-location-dot"></i><span></span></div>
 
-          <form id="contact-form" class="contact-form" novalidate>
+          <div class="contact-items">
 
-            <div class="form-row">
-              <div class="form-group">
-                <label for="nombre">Nombre *</label>
-                <input
-                  type="text"
-                  id="nombre"
-                  name="nombre"
-                  placeholder="Tu nombre"
-                  required
-                  autocomplete="given-name"
-                />
-                <span class="error-msg">Por favor, introduce tu nombre</span>
-              </div>
-              <div class="form-group">
-                <label for="apellidos">Apellidos</label>
-                <input
-                  type="text"
-                  id="apellidos"
-                  name="apellidos"
-                  placeholder="Tus apellidos"
-                  autocomplete="family-name"
-                />
+            <div class="contact-item">
+              <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-item-text">
+                <p class="label">Dirección</p>
+                <p>
+                  Calle de Alfonso I, 14<br>
+                  50001 Zaragoza, Aragón, España<br>
+                  <a href="https://maps.google.com/?q=Calle+Alfonso+I+14+Zaragoza" target="_blank" rel="noopener" style="color: var(--gold); font-size: 0.85rem; margin-top: 6px; display: inline-block;">
+                    <i class="fa-solid fa-map-pin"></i> Ver en Google Maps
+                  </a>
+                </p>
               </div>
             </div>
 
-            <div class="form-row">
-              <div class="form-group">
-                <label for="email">Email *</label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="tu@email.com"
-                  required
-                  autocomplete="email"
-                />
-                <span class="error-msg">Introduce un email válido</span>
-              </div>
-              <div class="form-group">
-                <label for="telefono">Teléfono</label>
-                <input
-                  type="tel"
-                  id="telefono"
-                  name="telefono"
-                  placeholder="600 000 000"
-                  autocomplete="tel"
-                />
-                <span class="error-msg">Número de teléfono no válido</span>
+            <div class="contact-item">
+              <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="contact-item-text">
+                <p class="label">Teléfono</p>
+                <p>
+                  <a href="tel:+34976000000">976 00 00 00</a><br>
+                  <small style="color: var(--gray-light); font-size: 0.82rem;">Llamadas y WhatsApp</small>
+                </p>
               </div>
             </div>
 
-            <div class="form-group">
-              <label for="servicio">Servicio de interés</label>
-              <select id="servicio" name="servicio">
-                <option value="">-- Seleccionar servicio --</option>
-                <option value="corte">Corte &amp; Peinado</option>
-                <option value="color">Color &amp; Mechas</option>
-                <option value="tratamiento">Tratamientos Capilares</option>
-                <option value="novia">Peinado de Novia</option>
-                <option value="barberia">Barbería Clásica</option>
-                <option value="extensiones">Extensiones</option>
-                <option value="otro">Otro / Consulta general</option>
-              </select>
+            <div class="contact-item">
+              <div class="contact-item-icon"><i class="fa-regular fa-envelope"></i></div>
+              <div class="contact-item-text">
+                <p class="label">Email</p>
+                <p><a href="mailto:info@antoniocomin.es">info@antoniocomin.es</a></p>
+              </div>
             </div>
 
-            <div class="form-group">
-              <label for="mensaje">Mensaje *</label>
-              <textarea
-                id="mensaje"
-                name="mensaje"
-                placeholder="Cuéntanos en qué podemos ayudarte..."
-                required
-              ></textarea>
-              <span class="error-msg">Por favor, escribe tu mensaje</span>
+            <div class="contact-item">
+              <div class="contact-item-icon"><i class="fa-regular fa-calendar-check"></i></div>
+              <div class="contact-item-text">
+                <p class="label">Reservas Online</p>
+                <p>
+                  <a href="https://booksy.com/es-es/tu-salon-placeholder" target="_blank" rel="noopener">
+                    Reservar cita en Booksy
+                  </a>
+                </p>
+              </div>
             </div>
 
-            <div class="form-group" style="flex-direction: row; align-items: flex-start; gap: 10px;">
-              <input type="checkbox" id="privacidad" name="privacidad" required style="margin-top: 4px; width: auto; accent-color: var(--gold);" />
-              <label for="privacidad" style="font-size: 0.82rem; font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--gray);">
-                He leído y acepto la <a href="#" style="color: var(--gold);">Política de Privacidad</a> *
-              </label>
-            </div>
+          </div>
 
-            <div class="form-submit">
-              <button type="submit" class="btn btn-gold">
-                <i class="fa-regular fa-paper-plane"></i> Enviar Mensaje
-              </button>
-            </div>
-
-          </form>
-
-          <!-- Mensaje de éxito -->
-          <div id="form-success" class="form-success">
-            <i class="fa-solid fa-circle-check"></i>
-            <h3>¡Mensaje Enviado!</h3>
-            <p>Gracias por contactarnos. Te responderemos en menos de 24 horas.</p>
-            <p style="margin-top: 12px; font-size: 0.88rem; color: var(--gray);">
-              O reserva directamente en
-              <a href="https://booksy.com/es-es/tu-salon-placeholder" target="_blank" rel="noopener" style="color: var(--gold);">Booksy</a>.
+          <!-- Redes sociales -->
+          <div style="margin-top: 32px;">
+            <p style="font-size: 0.8rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px;">
+              Síguenos en redes sociales
             </p>
+            <div class="contact-socials">
+              <a href="#" class="contact-social-btn instagram" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i> Instagram
+              </a>
+              <a href="#" class="contact-social-btn facebook" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i> Facebook
+              </a>
+              <a href="https://wa.me/34600000000" target="_blank" rel="noopener" class="contact-social-btn whatsapp" aria-label="WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+              </a>
+            </div>
           </div>
 
         </div>

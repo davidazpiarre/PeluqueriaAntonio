@@ -11,11 +11,9 @@ document.addEventListener('DOMContentLoaded', () => {
       if (window.scrollY > 60) {
         header.classList.add('scrolled');
         header.classList.remove('transparent');
-      } else {
+      } else if (document.body.dataset.heroPage) {
         header.classList.remove('scrolled');
-        if (document.body.dataset.heroPage) {
-          header.classList.add('transparent');
-        }
+        header.classList.add('transparent');
       }
     };
     if (document.body.dataset.heroPage) header.classList.add('transparent');
@@ -231,17 +229,33 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ---- 10. RESALTAR DÍA ACTUAL en horario ---- */
-  const scheduleRows = document.querySelectorAll('.schedule-table tr[data-day]');
+  const scheduleRows = document.querySelectorAll('.schedule-table tr[data-day], .hero-schedule tr[data-day], .hero-schedule tr[data-days]');
   if (scheduleRows.length > 0) {
     const today = new Date().getDay(); // 0=Dom, 1=Lun ... 6=Sáb
     scheduleRows.forEach(row => {
-      if (parseInt(row.dataset.day) === today) {
+      if (row.dataset.day !== undefined && parseInt(row.dataset.day) === today) {
+        row.classList.add('today');
+      } else if (row.dataset.days && row.dataset.days.split(',').map(Number).includes(today)) {
         row.classList.add('today');
       }
     });
   }
 
-  /* ---- 11. CONTADOR de años de experiencia ---- */
+  /* ---- 11. TABS DE TARIFAS ---- */
+  const pricingTabBtns = document.querySelectorAll('.pricing-tab-btn');
+  if (pricingTabBtns.length > 0) {
+    pricingTabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        pricingTabBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.pricing-panel').forEach(p => p.classList.remove('active'));
+        const panel = document.getElementById('pricing-' + btn.dataset.tab);
+        if (panel) panel.classList.add('active');
+      });
+    });
+  }
+
+  /* ---- 12. CONTADOR de años de experiencia ---- */
   const counter = document.querySelector('.counter-num');
   if (counter) {
     const target = parseInt(counter.dataset.target);
